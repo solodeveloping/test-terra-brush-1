@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://cocgq54whhawh"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_sfkqh"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_d66px"]
+radius = 1.0
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_sfkqh"]
+radius = 2.0
+
+[node name="Sphere" type="Node3D" unique_id=2130410281]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=515977029]
+mesh = SubResource("SphereMesh_sfkqh")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=335505848]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=729780719]
+shape = SubResource("SphereShape3D_d66px")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=2105570991]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=93865128]
+shape = SubResource("SphereShape3D_sfkqh")
+debug_color = Color(0.84289575, 0.0010787064, 0.91787773, 0.41960785)

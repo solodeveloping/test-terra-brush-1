@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://dp1ywikevabfv"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_d66px"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sfkqh"]
+size = Vector3(1.65, 1.45, 1.63)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_d66px"]
+size = Vector3(3, 3, 3)
+
+[node name="Cube" type="Node3D" unique_id=1468317969]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=2065100986]
+mesh = SubResource("BoxMesh_d66px")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=766493213]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=486888198]
+shape = SubResource("BoxShape3D_sfkqh")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=108548924]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=844027416]
+shape = SubResource("BoxShape3D_d66px")
+debug_color = Color(0.83829004, 0.0012090445, 0.92830795, 0.41960785)

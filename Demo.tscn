@@ -1,0 +1,198 @@
+[gd_scene format=3 uid="uid://bpr1wcqhuoo3h"]
+
+[ext_resource type="Texture2D" uid="uid://b5e1esrym0ntv" path="res://textures/Ground003_1K-JPG/Ground003_1K-JPG_Color.jpg" id="1_mv2vf"]
+[ext_resource type="Texture2D" uid="uid://ug2uhmddr1mq" path="res://textures/Ground003_1K-JPG/Ground003_1K-JPG_NormalGL.jpg" id="2_0gxxm"]
+[ext_resource type="Texture2D" uid="uid://ujuosmggpci2" path="res://textures/Ground003_1K-JPG/Ground003_1K-JPG_Roughness.jpg" id="3_qefpf"]
+[ext_resource type="Texture2D" uid="uid://cvkj2w3yyv55t" path="res://textures/Rock051_1K-JPG/Rock051_1K-JPG_Color.jpg" id="4_7hcei"]
+[ext_resource type="Texture2D" uid="uid://dqlj5afl66m8n" path="res://textures/Rock051_1K-JPG/Rock051_1K-JPG_NormalGL.jpg" id="5_77st1"]
+[ext_resource type="Texture2D" uid="uid://ihi44hj5sywp" path="res://textures/Rock051_1K-JPG/Rock051_1K-JPG_Roughness.jpg" id="6_x8ips"]
+[ext_resource type="Texture2D" uid="uid://c61vq50v2y0xk" path="res://textures/Ground054_1K-JPG/Ground054_1K-JPG_Color.jpg" id="7_wq276"]
+[ext_resource type="Texture2D" uid="uid://c4twfsg0tiqrp" path="res://textures/Ground054_1K-JPG/Ground054_1K-JPG_NormalGL.jpg" id="8_blpfm"]
+[ext_resource type="Texture2D" uid="uid://boxo1fi0iryja" path="res://textures/Ground054_1K-JPG/Ground054_1K-JPG_Roughness.jpg" id="9_wxrgs"]
+[ext_resource type="Texture2D" uid="uid://c8c6qhoffq7rj" path="res://textures/Snow014_1K-JPG/Snow014_1K-JPG_Color.jpg" id="10_cj1ax"]
+[ext_resource type="Texture2D" uid="uid://bxss8pjv18kca" path="res://textures/Snow014_1K-JPG/Snow014_1K-JPG_NormalGL.jpg" id="11_1jwcv"]
+[ext_resource type="Texture2D" uid="uid://cevv7ui25m2qb" path="res://textures/Snow014_1K-JPG/Snow014_1K-JPG_Roughness.jpg" id="12_fx1gx"]
+[ext_resource type="Image" uid="uid://dx3uaj4h6yyoj" path="res://Node3D/Heightmap_0_0.res" id="13_oqral"]
+[ext_resource type="Texture2D" uid="uid://cc7g47taewdiu" path="res://Assets/kenney_foliage-sprites/PNG/Flat/sprite_0001.png" id="13_qefpf"]
+[ext_resource type="Image" uid="uid://b7247n6vybkt1" path="res://Node3D/Foliage_0_0_0.res" id="14_7hcei"]
+[ext_resource type="Image" uid="uid://6abjywcofa1o" path="res://Node3D/Splatmap_0_0_0.res" id="14_7yig0"]
+[ext_resource type="Texture2D" uid="uid://bxhmw25523kb6" path="res://textures/Snow010A_1K-JPG/Snow010A_1K-JPG_NormalDX.jpg" id="14_blpfm"]
+[ext_resource type="Texture2D" uid="uid://dimbjd7jr2iur" path="res://textures/Snow010A_1K-JPG/Snow010A_1K-JPG_Roughness.jpg" id="15_wxrgs"]
+[ext_resource type="Texture2D" uid="uid://b6yo0m7g425rc" path="res://textures/Snow010A_1K-JPG/Snow010A_1K-JPG_Color.jpg" id="16_cj1ax"]
+[ext_resource type="Image" uid="uid://drvm4iudcrdmn" path="res://Node3D/Object_0_0_0.res" id="19_0yma2"]
+[ext_resource type="Image" uid="uid://cgvy3amgo1ed6" path="res://Node3D/Snow_0_0.res" id="19_1jwcv"]
+[ext_resource type="Image" uid="uid://ddusde7xt3akm" path="res://Node3D/Water_0_0.res" id="21_fx1gx"]
+[ext_resource type="Image" uid="uid://cv2ahp0u6avio" path="res://Node3D/Foliage_-1_0_0.res" id="22_jvk2v"]
+[ext_resource type="Image" uid="uid://d3g1ey3hpoux0" path="res://Node3D/Heightmap_-1_0.res" id="23_dmo1d"]
+[ext_resource type="Image" uid="uid://dghhyemhga2s0" path="res://Node3D/Snow_-1_0.res" id="24_4y0hi"]
+[ext_resource type="Image" uid="uid://drqpxfueykrfq" path="res://Node3D/Splatmap_-1_0_0.res" id="25_0yma2"]
+[ext_resource type="Image" uid="uid://bi8gle72lllq5" path="res://Node3D/Object_-1_0_0.res" id="25_fenix"]
+[ext_resource type="Image" uid="uid://cdu2fhbqhnyio" path="res://Node3D/Water_-1_0.res" id="26_fenix"]
+[ext_resource type="Image" uid="uid://6sjy46red8e7" path="res://Node3D/Foliage_0_-2_0.res" id="27_5krsf"]
+[ext_resource type="Image" uid="uid://cc3b7h86qmdh5" path="res://Node3D/Heightmap_0_-2.res" id="28_4x33b"]
+[ext_resource type="Image" uid="uid://mdbfk5mbnpht" path="res://Node3D/Snow_0_-2.res" id="29_thi2l"]
+[ext_resource type="Image" uid="uid://mic06an1y16x" path="res://Node3D/Splatmap_0_-2_0.res" id="30_somlq"]
+[ext_resource type="Image" uid="uid://c168gulq5h1mu" path="res://Node3D/Object_0_-2_0.res" id="31_5krsf"]
+[ext_resource type="Image" uid="uid://q5258mg2kqgy" path="res://Node3D/Water_0_-2.res" id="31_kstas"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_0yma2"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_fenix"]
+sky_material = SubResource("ProceduralSkyMaterial_0yma2")
+
+[sub_resource type="Environment" id="Environment_5krsf"]
+background_mode = 2
+sky = SubResource("Sky_fenix")
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="TextureSetResource" id="TextureSetResource_uh22e"]
+albedoTexture = ExtResource("1_mv2vf")
+normalTexture = ExtResource("2_0gxxm")
+roughnessTexture = ExtResource("3_qefpf")
+
+[sub_resource type="TextureSetResource" id="TextureSetResource_esjwn"]
+albedoTexture = ExtResource("4_7hcei")
+normalTexture = ExtResource("5_77st1")
+roughnessTexture = ExtResource("6_x8ips")
+
+[sub_resource type="TextureSetResource" id="TextureSetResource_y7u4v"]
+albedoTexture = ExtResource("7_wq276")
+normalTexture = ExtResource("8_blpfm")
+roughnessTexture = ExtResource("9_wxrgs")
+
+[sub_resource type="TextureSetResource" id="TextureSetResource_jvk2v"]
+albedoTexture = ExtResource("10_cj1ax")
+normalTexture = ExtResource("11_1jwcv")
+roughnessTexture = ExtResource("12_fx1gx")
+
+[sub_resource type="TextureSetsResource" id="TextureSetsResource_dmo1d"]
+textureSets = Array[TextureSetResource]([SubResource("TextureSetResource_uh22e"), SubResource("TextureSetResource_esjwn"), SubResource("TextureSetResource_y7u4v"), SubResource("TextureSetResource_jvk2v")])
+
+[sub_resource type="QuadMesh" id="QuadMesh_x8ips"]
+center_offset = Vector3(0, 0.5, 0)
+
+[sub_resource type="FoliageDefinitionResource" id="FoliageDefinitionResource_wq276"]
+mesh = SubResource("QuadMesh_x8ips")
+meshScale = Vector3(3, 3, 3)
+albedo = Color(0.3606232, 0.75942105, 0, 1)
+albedoTextures = Array[Texture2D]([ExtResource("13_qefpf")])
+
+[sub_resource type="FoliageResource" id="FoliageResource_blpfm"]
+definition = SubResource("FoliageDefinitionResource_wq276")
+
+[sub_resource type="ObjectOctreeLODDefinitionResource" id="ObjectOctreeLODDefinitionResource_4x33b"]
+
+[sub_resource type="ObjectOctreeLODMeshesDefinitionResource" id="ObjectOctreeLODMeshesDefinitionResource_thi2l"]
+
+[sub_resource type="ObjectDefinitionResource" id="ObjectDefinitionResource_jvk2v"]
+strategy = 2
+lodList = Array[ObjectOctreeLODDefinitionResource]([SubResource("ObjectOctreeLODDefinitionResource_4x33b")])
+lodMeshes = Array[ObjectOctreeLODMeshesDefinitionResource]([SubResource("ObjectOctreeLODMeshesDefinitionResource_thi2l")])
+
+[sub_resource type="ObjectResource" id="ObjectResource_dmo1d"]
+definition = SubResource("ObjectDefinitionResource_jvk2v")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_oqral"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_7yig0"]
+noise = SubResource("FastNoiseLite_oqral")
+seamless = true
+as_normal_map = true
+seamless_blend_skirt = 1.0
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_uh22e"]
+seed = 1
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_esjwn"]
+noise = SubResource("FastNoiseLite_uh22e")
+seamless = true
+as_normal_map = true
+seamless_blend_skirt = 1.0
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_y7u4v"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_jvk2v"]
+noise = SubResource("FastNoiseLite_y7u4v")
+seamless = true
+
+[sub_resource type="WaterResource" id="WaterResource_dmo1d"]
+waterColor = Color(0.21176471, 0.7176471, 1, 1)
+waterFresnelColor = Color(0.45490196, 0.49411765, 1, 1)
+waterRoughness = 1.0
+waterNormalMap = SubResource("NoiseTexture2D_7yig0")
+waterNormalMap2 = SubResource("NoiseTexture2D_esjwn")
+waterStrength = 0.2
+waterWave = SubResource("NoiseTexture2D_jvk2v")
+waterColorDeep = Color(0.16867721, 0.106512435, 0.8326319, 1)
+waterColorShallow = Color(0.2509804, 0.45490196, 1, 1)
+waterEdgeColor = Color(0.43053207, 0.7205865, 0.99038893, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_4y0hi"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_0yma2"]
+noise = SubResource("FastNoiseLite_4y0hi")
+seamless = true
+seamless_blend_skirt = 1.0
+
+[sub_resource type="SnowResource" id="SnowResource_fenix"]
+snowFactor = 2.015
+snowColorTexture = ExtResource("16_cj1ax")
+snowColorNormal = ExtResource("14_blpfm")
+snowColorRoughness = ExtResource("15_wxrgs")
+noise = SubResource("NoiseTexture2D_0yma2")
+noiseFactor = 0.525
+
+[sub_resource type="ZoneResource" id="ZoneResource_4y0hi"]
+heightMapImage = ExtResource("13_oqral")
+splatmapsImage = Array[Image]([ExtResource("14_7yig0")])
+foliagesImage = Array[Image]([ExtResource("14_7hcei")])
+objectsImage = Array[Image]([ExtResource("19_0yma2")])
+waterImage = ExtResource("21_fx1gx")
+snowImage = ExtResource("19_1jwcv")
+
+[sub_resource type="ZoneResource" id="ZoneResource_0j3fd"]
+zonePosition = Vector2i(-1, 0)
+heightMapImage = ExtResource("23_dmo1d")
+splatmapsImage = Array[Image]([ExtResource("25_0yma2")])
+foliagesImage = Array[Image]([ExtResource("22_jvk2v")])
+objectsImage = Array[Image]([ExtResource("25_fenix")])
+waterImage = ExtResource("26_fenix")
+snowImage = ExtResource("24_4y0hi")
+
+[sub_resource type="ZoneResource" id="ZoneResource_2bsjr"]
+zonePosition = Vector2i(0, -2)
+heightMapImage = ExtResource("28_4x33b")
+splatmapsImage = Array[Image]([ExtResource("30_somlq")])
+foliagesImage = Array[Image]([ExtResource("27_5krsf")])
+objectsImage = Array[Image]([ExtResource("31_5krsf")])
+waterImage = ExtResource("31_kstas")
+snowImage = ExtResource("29_thi2l")
+
+[sub_resource type="ZonesResource" id="ZonesResource_0yma2"]
+zones = Array[ZoneResource]([SubResource("ZoneResource_4y0hi"), SubResource("ZoneResource_0j3fd"), SubResource("ZoneResource_2bsjr")])
+
+[node name="Node3D" type="Node3D" unique_id=1867224918]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=219239556]
+environment = SubResource("Environment_5krsf")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1330118083]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="TerraBrush" type="TerraBrush" parent="." unique_id=1356260473]
+dataPath = "res://Node3D"
+textureSets = SubResource("TextureSetsResource_dmo1d")
+foliages = Array[FoliageResource]([SubResource("FoliageResource_blpfm")])
+objects = Array[ObjectResource]([SubResource("ObjectResource_dmo1d")])
+waterDefinition = SubResource("WaterResource_dmo1d")
+snowDefinition = SubResource("SnowResource_fenix")
+terrainZones = SubResource("ZonesResource_0yma2")
+physics_interpolation_mode = 2
+metadata/_edit_lock_ = true
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1987729957]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 31, 56)
